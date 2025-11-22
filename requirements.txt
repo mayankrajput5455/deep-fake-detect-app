@@ -1,7 +1,17 @@
+# Core ML libraries
 torch
 torchvision
+torchaudio
 timm
+scikit-learn
 numpy
 pillow
-scikit-learn
+
+# Web & UI
 streamlit
+
+# Optional (useful utilities)
+opencv-python
+facenet-pytorch
+tqdm
+
