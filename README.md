@@ -47,7 +47,7 @@ deepfake-detect/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/deepfake-detect.git
+https://github.com/mayankrajput5455/deep-fake-detect-app.git
 cd deepfake-detect
 ```
 
